@@ -6,101 +6,75 @@
     <title>JARVIS - Privacy Policy</title>
     <style>
         body {
-            background: #070d18;
+            background: #0b1120;
             color: #e2e8f0;
             font-family: Arial, sans-serif;
-            line-height: 1.8;
-            margin: 0;
-            padding: 30px;
-        }
-        main {
             max-width: 850px;
-            margin: auto;
+            margin: 40px auto;
+            padding: 20px;
+            line-height: 1.7;
         }
-        h1, h2, a {
-            color: #00d9ff;
-        }
+        h1, h2 { color: #38bdf8; }
+        a { color: #38bdf8; }
     </style>
 </head>
 <body>
-<main>
 
 <h1>JARVIS Privacy Policy</h1>
-<p>Effective date: December 16, 2026</p>
+<p>Last updated: December 16, 2026</p>
 
-<h2>1. Application purpose</h2>
-<p>
-JARVIS is a private, self-hosted personal dashboard
-intended for personal use by authorized account owners.
-</p>
+<h2>1. Purpose</h2>
+<p>JARVIS is a private, self-hosted personal dashboard
+designed to manage personal devices and connected services.</p>
 
-<h2>2. Google user data accessed</h2>
-<p>
-With explicit user authorization, JARVIS accesses Gmail
-data through the Gmail API using read-only permissions.
-This includes sender information, email subjects,
-message snippets, timestamps and unread message counts.
-</p>
+<h2>2. Google Gmail</h2>
+<p>JARVIS uses read-only Gmail access to display recent
+emails, sender information, subjects, snippets and unread
+message counts. It does not send, modify or delete emails.</p>
 
-<h2>3. Use of Google user data</h2>
-<p>
-Google user data is used exclusively to display email
-information within the private JARVIS dashboard.
-JARVIS does not send, modify or delete emails.
-</p>
+<h2>3. Google Calendar</h2>
+<p>JARVIS uses read-only Google Calendar access to display
+calendar events, dates, times and locations.
+It does not create, modify or delete calendar events.</p>
 
-<h2>4. Data storage and protection</h2>
-<p>
-OAuth credentials and tokens are stored on the private
-JARVIS server. Access to the dashboard is restricted
-through private network connectivity and authentication.
-Email information may be temporarily processed or cached
-to provide dashboard functionality.
-</p>
+<h2>4. Spotify</h2>
+<p>JARVIS accesses Spotify playback information, connected
+devices, playlists and saved tracks. It also allows the
+authorized user to control music playback.</p>
 
-<h2>5. Data sharing</h2>
-<p>
-JARVIS does not sell Google user data, use it for
-advertising or share it with third parties.
-Google user data is not used to train artificial
-intelligence or machine learning models.
-</p>
+<h2>5. Data Storage and Security</h2>
+<p>OAuth credentials are stored on a private server with
+restricted file permissions. Dashboard access is protected
+by authentication and a private Tailscale network.</p>
 
-<h2>6. Data retention and deletion</h2>
-<p>
-Google account access can be revoked at any time through
-the Google Account security settings. Locally stored
-OAuth tokens and cached email data can be removed by
-the JARVIS administrator.
-</p>
+<p>Service data may be temporarily cached to improve
+performance. Server backups may contain OAuth credentials
+and configuration data.</p>
 
-<h2>7. Google API compliance</h2>
-<p>
-JARVIS's use and transfer of information received from
-Google APIs adheres to the Google API Services User
-Data Policy, including the Limited Use requirements.
-</p>
+<h2>6. Data Sharing</h2>
+<p>JARVIS does not sell personal data or use connected
+service data for advertising. Data is processed to provide
+the requested dashboard functionality.</p>
 
-<p>
-<a href="https://developers.google.com/terms/api-services-user-data-policy">
-Google API Services User Data Policy
-</a>
-</p>
+<p>Google user data is not provided to external AI services
+or used to train AI models.</p>
 
-<h2>8. Contact</h2>
-<p>
-For privacy questions, contact the project administrator
-through the project's GitHub repository.
-</p>
+<h2>7. Google API Limited Use</h2>
+<p>JARVIS's use and transfer of information received from
+Google APIs will adhere to the Google API Services User
+Data Policy, including the Limited Use requirements.</p>
 
-<p>
-<a href="https://github.com/SKY-Thijmen/jarvis-dashboard">
-JARVIS GitHub Repository
-</a>
-</p>
+<h2>8. Revoking Access and Deleting Data</h2>
+<p>Users can revoke connected service permissions through
+their Google or Spotify account settings.</p>
 
-<a href="index.html">Return to homepage</a>
+<p>Stored credentials can be deleted from the JARVIS server.
+Historical backups must also be removed or allowed to expire
+to eliminate retained copies.</p>
 
-</main>
+<h2>9. Contact</h2>
+<p>Questions regarding this privacy policy can be submitted
+through the JARVIS Dashboard GitHub repository.</p>
+
 </body>
 </html>
